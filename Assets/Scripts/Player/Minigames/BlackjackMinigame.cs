@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.UI;
 using TMPro;
 
 public enum BlackjackPhase
@@ -52,7 +53,7 @@ public class BlackjackCard
             case 13: r = "K"; break;
             default: r = rank.ToString(); break;
         }
-        string[] suits = { "S", "H", "D", "C" };
+        string[] suits = { "\u2660", "\u2665", "\u2666", "\u2663" };
         return r + suits[suit];
     }
 }
@@ -66,6 +67,21 @@ public class BlackjackMinigame : MonoBehaviour
     public TextMeshProUGUI dealerHandText;
     public TextMeshProUGUI statusText;
     public TextMeshProUGUI questionText;
+
+    public GameObject actionPanel;
+    public GameObject questionPanel;
+    public GameObject choicePanel;
+
+    public Button hitButton;
+    public Button standButton;
+    public Button restartButton;
+    public Button closeButton;
+    public Button[] answerButtons;
+    public Button[] choiceButtons;
+
+    public bool startOnPlay = false;
+    public int testDifficulty = 0;
+    public int testLevel = 0;
 
     public BlackjackPhase phase = BlackjackPhase.Dealing;
     public int minigameDifficulty = 0;
@@ -86,11 +102,38 @@ public class BlackjackMinigame : MonoBehaviour
     private int module = 0;
     private bool dealerHoleHidden = true;
 
+    void Awake()
+    {
+        if (hitButton != null) hitButton.onClick.AddListener(Hit);
+        if (standButton != null) standButton.onClick.AddListener(Stand);
+        if (restartButton != null) restartButton.onClick.AddListener(RestartPlay);
+        if (closeButton != null) closeButton.onClick.AddListener(CloseWindow);
+
+        for (int i = 0; i < answerButtons.Length; i++)
+        {
+            int index = i;
+            answerButtons[i].onClick.AddListener(() => SubmitAnswer(index));
+        }
+        for (int i = 0; i < choiceButtons.Length; i++)
+        {
+            int index = i;
+            choiceButtons[i].onClick.AddListener(() => ChooseOfferedCard(index));
+        }
+    }
+
+    void Start()
+    {
+        if (startOnPlay)
+        {
+            StartBlackjack(testDifficulty, testLevel);
+        }
+    }
+
     public void StartBlackjack(int d, int level)
     {
         module = level;
         minigameDifficulty = d;
-        GameController.Instance.StartMinigame();
+        if (GameController.Instance != null) GameController.Instance.StartMinigame();
         Blackjack.SetActive(true);
         RestartPlay();
     }
@@ -99,7 +142,7 @@ public class BlackjackMinigame : MonoBehaviour
     {
         StopAllCoroutines();
         ClearHands();
-        GameController.Instance.EndMinigame();
+        if (GameController.Instance != null) GameController.Instance.EndMinigame();
         Blackjack.SetActive(false);
     }
 
@@ -175,6 +218,7 @@ public class BlackjackMinigame : MonoBehaviour
     private IEnumerator DealOpeningHands()
     {
         phase = BlackjackPhase.Dealing;
+        UpdatePanels();
         playerHand.Add(DrawFromDeck());
         dealerHand.Add(DrawFromDeck());
         playerHand.Add(DrawFromDeck());
@@ -188,6 +232,7 @@ public class BlackjackMinigame : MonoBehaviour
             yield break;
         }
         phase = BlackjackPhase.PlayerTurn;
+        UpdatePanels();
         SetStatus("Hit or Stand?");
     }
 
@@ -200,6 +245,9 @@ public class BlackjackMinigame : MonoBehaviour
     private IEnumerator AskQuestion()
     {
         phase = BlackjackPhase.Answering;
+        UpdatePanels();
+        SetStatus("Loading question...");
+        questionText.text = "";
         yield return new WaitUntil(() => pilot.gotQuestions);
         currentQuestion = pilot.moduleManager.GetRandomQuestion(module, (int)(difficulty / 20));
         ShowQuestion(currentQuestion);
@@ -208,6 +256,22 @@ public class BlackjackMinigame : MonoBehaviour
     private void ShowQuestion(Question q)
     {
         questionText.text = q.question;
+        SetStatus("Answer correctly to pick your card.");
+
+        if (q.options.Count > answerButtons.Length)
+        {
+            Debug.LogWarning("Blackjack: question has " + q.options.Count + " options but only " + answerButtons.Length + " answer buttons.");
+        }
+
+        for (int i = 0; i < answerButtons.Length; i++)
+        {
+            bool show = i < q.options.Count;
+            answerButtons[i].gameObject.SetActive(show);
+            if (show)
+            {
+                answerButtons[i].GetComponentInChildren<TextMeshProUGUI>().text = q.options[i].text;
+            }
+        }
     }
 
     public void SubmitAnswer(int optionIndex)
@@ -223,17 +287,33 @@ public class BlackjackMinigame : MonoBehaviour
         }
         else
         {
-            GivePlayerCard(DrawFromDeck());
+            BlackjackCard card = DrawFromDeck();
+            GivePlayerCard(card);
+            if (phase == BlackjackPhase.PlayerTurn)
+            {
+                SetStatus("Wrong! You got a random card: " + card + "\nHit or Stand?");
+            }
         }
     }
 
     private void OfferCardChoice()
     {
         phase = BlackjackPhase.ChoosingCard;
+        UpdatePanels();
         offeredCards.Clear();
         offeredCards.Add(DrawFromDeck());
         offeredCards.Add(DrawFromDeck());
-        SetStatus("Correct! Pick a card: [0] " + offeredCards[0] + "  [1] " + offeredCards[1]);
+        SetStatus("Correct! Pick a card.");
+
+        for (int i = 0; i < choiceButtons.Length; i++)
+        {
+            bool show = i < offeredCards.Count;
+            choiceButtons[i].gameObject.SetActive(show);
+            if (show)
+            {
+                choiceButtons[i].GetComponentInChildren<TextMeshProUGUI>().text = offeredCards[i].ToString();
+            }
+        }
     }
 
     public void ChooseOfferedCard(int index)
@@ -262,11 +342,13 @@ public class BlackjackMinigame : MonoBehaviour
         }
         else if (value == 21)
         {
+            phase = BlackjackPhase.PlayerTurn;
             Stand();
         }
         else
         {
             phase = BlackjackPhase.PlayerTurn;
+            UpdatePanels();
             SetStatus("Hit or Stand?");
         }
     }
@@ -280,6 +362,8 @@ public class BlackjackMinigame : MonoBehaviour
     private IEnumerator DealerTurn()
     {
         phase = BlackjackPhase.DealerTurn;
+        UpdatePanels();
+        SetStatus("Dealer's turn...");
         dealerHoleHidden = false;
         UpdateHandTexts();
 
@@ -308,6 +392,7 @@ public class BlackjackMinigame : MonoBehaviour
     private void EndRound(BlackjackResult result)
     {
         phase = BlackjackPhase.GameEnd;
+        UpdatePanels();
         dealerHoleHidden = false;
         UpdateHandTexts();
         SetStatus(result.ToString());
@@ -329,22 +414,32 @@ public class BlackjackMinigame : MonoBehaviour
             score = pushScore;
         }
 
-        if (coins > 0) CoinManager.Instance.AddCoin(coins);
-        if (score > 0) ScoreManager.Instance.AddMinigameScore(score);
+        if (coins > 0 && CoinManager.Instance != null) CoinManager.Instance.AddCoin(coins);
+        if (score > 0 && ScoreManager.Instance != null) ScoreManager.Instance.AddMinigameScore(score);
 
         SetStatus(result + "\nYou got " + coins + " coin(s) and " + score + " points");
     }
 
+    private void UpdatePanels()
+    {
+        if (actionPanel != null) actionPanel.SetActive(phase == BlackjackPhase.PlayerTurn);
+        if (questionPanel != null) questionPanel.SetActive(phase == BlackjackPhase.Answering);
+        if (choicePanel != null) choicePanel.SetActive(phase == BlackjackPhase.ChoosingCard);
+        if (restartButton != null) restartButton.gameObject.SetActive(phase == BlackjackPhase.GameEnd);
+    }
+
     private void UpdateHandTexts()
     {
-        playerHandText.text = HandToString(playerHand) + " (" + HandValue(playerHand) + ")";
+        playerHandText.text = "You: " + HandToString(playerHand) + " (" + HandValue(playerHand) + ")";
         if (dealerHoleHidden && dealerHand.Count > 1)
         {
-            dealerHandText.text = dealerHand[0] + " ??";
+            List<BlackjackCard> visible = new List<BlackjackCard>(dealerHand);
+            visible.RemoveAt(1);
+            dealerHandText.text = "Dealer: " + dealerHand[0] + " ?? (" + HandValue(visible) + " + ?)";
         }
         else
         {
-            dealerHandText.text = HandToString(dealerHand) + " (" + HandValue(dealerHand) + ")";
+            dealerHandText.text = "Dealer: " + HandToString(dealerHand) + " (" + HandValue(dealerHand) + ")";
         }
     }
 
