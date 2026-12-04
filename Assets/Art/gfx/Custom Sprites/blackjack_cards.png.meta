@@ -1,0 +1,1482 @@
+fileFormatVersion: 2
+guid: 7da84ce405582244daeeb1005d636129
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8074874087796675718
+    second: blackjack_0
+  - first:
+      213: -6056372959701407635
+    second: blackjack_1
+  - first:
+      213: 5602467295481951106
+    second: blackjack_2
+  - first:
+      213: 3731435975037245232
+    second: blackjack_3
+  - first:
+      213: -1632921809474472740
+    second: blackjack_4
+  - first:
+      213: -8035075656146188468
+    second: blackjack_5
+  - first:
+      213: -3823702879447715079
+    second: blackjack_6
+  - first:
+      213: -5116190457816994767
+    second: blackjack_7
+  - first:
+      213: 8160430746844730666
+    second: blackjack_8
+  - first:
+      213: -6040793406807571796
+    second: blackjack_9
+  - first:
+      213: -8797944392057772178
+    second: blackjack_10
+  - first:
+      213: 7277723047230617545
+    second: blackjack_11
+  - first:
+      213: 3777532796368535257
+    second: blackjack_12
+  - first:
+      213: 9047993763792687779
+    second: blackjack_13
+  - first:
+      213: 6038203783775391198
+    second: blackjack_14
+  - first:
+      213: 6054390106630136941
+    second: blackjack_15
+  - first:
+      213: 3257580504426169857
+    second: blackjack_16
+  - first:
+      213: -7361261080658067932
+    second: blackjack_17
+  - first:
+      213: -5034629407928930786
+    second: blackjack_18
+  - first:
+      213: -6383839895120906333
+    second: blackjack_19
+  - first:
+      213: 5867101755881817795
+    second: blackjack_20
+  - first:
+      213: -2682716444146562893
+    second: blackjack_21
+  - first:
+      213: -8683585301552834055
+    second: blackjack_22
+  - first:
+      213: -2819266814739531517
+    second: blackjack_23
+  - first:
+      213: 3354746577029847489
+    second: blackjack_24
+  - first:
+      213: 4539954857461913467
+    second: blackjack_25
+  - first:
+      213: -5804189678007760435
+    second: blackjack_26
+  - first:
+      213: 7324749743494715546
+    second: blackjack_27
+  - first:
+      213: 8104862263122304409
+    second: blackjack_28
+  - first:
+      213: -1069578832501954124
+    second: blackjack_29
+  - first:
+      213: 7110609081987277965
+    second: blackjack_30
+  - first:
+      213: -8246333732912995341
+    second: blackjack_31
+  - first:
+      213: -6342598102353014782
+    second: blackjack_32
+  - first:
+      213: -4428098128703546966
+    second: blackjack_33
+  - first:
+      213: -7560655238454236649
+    second: blackjack_34
+  - first:
+      213: 5883986649282291479
+    second: blackjack_35
+  - first:
+      213: 1834025622243803465
+    second: blackjack_36
+  - first:
+      213: 5945116671221047477
+    second: blackjack_37
+  - first:
+      213: 8230513695856105618
+    second: blackjack_38
+  - first:
+      213: 7594259607108704051
+    second: blackjack_39
+  - first:
+      213: 511594781650977250
+    second: blackjack_40
+  - first:
+      213: -9179318581539187577
+    second: blackjack_41
+  - first:
+      213: 2646998058041069526
+    second: blackjack_42
+  - first:
+      213: 5174285842038363752
+    second: blackjack_43
+  - first:
+      213: 4080728314143525939
+    second: blackjack_44
+  - first:
+      213: 3989076233602534594
+    second: blackjack_45
+  - first:
+      213: -3406077734648603380
+    second: blackjack_46
+  - first:
+      213: 7702827247823003531
+    second: blackjack_47
+  - first:
+      213: -8579151360276117972
+    second: blackjack_48
+  - first:
+      213: -2632688697808028711
+    second: blackjack_49
+  - first:
+      213: 380620662340591077
+    second: blackjack_50
+  - first:
+      213: -8248382983277060791
+    second: blackjack_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: blackjack_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1155
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7b6fd6bcc840ff80800000000000000
+      internalID: -8074874087796675718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_1
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1155
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6867b591e073fba0800000000000000
+      internalID: -6056372959701407635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_2
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1155
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 283f1f47256ffbd40800000000000000
+      internalID: 5602467295481951106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_3
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1155
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0375532df39b8c330800000000000000
+      internalID: 3731435975037245232
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 1059
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd439401442b659e0800000000000000
+      internalID: -1632921809474472740
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_5
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 1059
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47840c234dad7090800000000000000
+      internalID: -8035075656146188468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_6
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 1059
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f271ef6d7a7feac0800000000000000
+      internalID: -3823702879447715079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_7
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 1059
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c2396a2e3aff8b0800000000000000
+      internalID: -5116190457816994767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_8
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 963
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a251bd7478caf3170800000000000000
+      internalID: 8160430746844730666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_9
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 963
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca286b9e66aca2ca0800000000000000
+      internalID: -6040793406807571796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_10
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 963
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e67a1cd503c67e580800000000000000
+      internalID: -8797944392057772178
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_11
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 963
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c7badb6d8aaff460800000000000000
+      internalID: 7277723047230617545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 866
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9de3fe6601e7c6430800000000000000
+      internalID: 3777532796368535257
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_13
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 866
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a210dcc36ee09d70800000000000000
+      internalID: 9047993763792687779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_14
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 866
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd0a5d79520cc350800000000000000
+      internalID: 6038203783775391198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_15
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 866
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64245579b3850450800000000000000
+      internalID: 6054390106630136941
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_16
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 769
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1064f899530453d20800000000000000
+      internalID: 3257580504426169857
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_17
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 769
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42eb77c7c0c87d990800000000000000
+      internalID: -7361261080658067932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_18
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 769
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e29a46a37612ab0800000000000000
+      internalID: -5034629407928930786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_19
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 769
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a7f95c307b0867a0800000000000000
+      internalID: -6383839895120906333
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_20
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 676
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c6086436f12c6150800000000000000
+      internalID: 5867101755881817795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_21
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 676
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b88b819b9315cad0800000000000000
+      internalID: -2682716444146562893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_22
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 676
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9d3240d25bd7780800000000000000
+      internalID: -8683585301552834055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_23
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 676
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3093764e4c3ffd8d0800000000000000
+      internalID: -2819266814739531517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 579
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c95253dc347e8e20800000000000000
+      internalID: 3354746577029847489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_25
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 579
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b77935f93e8210f30800000000000000
+      internalID: 4539954857461913467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_26
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 579
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc9cb516d30637fa0800000000000000
+      internalID: -5804189678007760435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_27
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 579
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98d2a1651db6a560800000000000000
+      internalID: 7324749743494715546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_28
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 483
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99d9fd279414a7070800000000000000
+      internalID: 8104862263122304409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_29
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 483
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b9a17df7b71821f0800000000000000
+      internalID: -1069578832501954124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_30
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 483
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d84a4845945fda260800000000000000
+      internalID: 7110609081987277965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_31
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 483
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f3666e29232f8d80800000000000000
+      internalID: -8246333732912995341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_32
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 387
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2009e2461a09af7a0800000000000000
+      internalID: -6342598102353014782
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_33
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 387
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa99d08863c3c82c0800000000000000
+      internalID: -4428098128703546966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_34
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 387
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a2db26e18231790800000000000000
+      internalID: -7560655238454236649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_35
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 387
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 717ac9dceae18a150800000000000000
+      internalID: 5883986649282291479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 291
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9418eca1694c37910800000000000000
+      internalID: 1834025622243803465
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_37
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 291
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b022682d1c418250800000000000000
+      internalID: 5945116671221047477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_38
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 291
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2989d786998a83270800000000000000
+      internalID: 8230513695856105618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_39
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 291
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 337dfc560ea346960800000000000000
+      internalID: 7594259607108704051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_40
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 195
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e1004d4ebc891700800000000000000
+      internalID: 511594781650977250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_41
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 195
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 784d63b52628c9080800000000000000
+      internalID: -9179318581539187577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_42
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 195
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6dfcfaa95b60cb420800000000000000
+      internalID: 2646998058041069526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_43
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 195
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 866970d0f81cec740800000000000000
+      internalID: 5174285842038363752
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_44
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 99
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c4765f7c8a1a830800000000000000
+      internalID: 4080728314143525939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_45
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 99
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cc05dd03bb0c5730800000000000000
+      internalID: 3989076233602534594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_46
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 99
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0d17e4b85e2bb0d0800000000000000
+      internalID: -3406077734648603380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_47
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 99
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8f90b01290f5ea60800000000000000
+      internalID: 7702827247823003531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_48
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 3
+        width: 64
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c26ce68ca4bb0f880800000000000000
+      internalID: -8579151360276117972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_49
+      rect:
+        serializedVersion: 2
+        x: 63
+        y: 3
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db77f2f39fc67bd0800000000000000
+      internalID: -2632688697808028711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_50
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 3
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ed1cfcc97c384500800000000000000
+      internalID: 380620662340591077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: blackjack_51
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 3
+        width: 65
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94dd466e06bd78d80800000000000000
+      internalID: -8248382983277060791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      blackjack_0: -8074874087796675718
+      blackjack_1: -6056372959701407635
+      blackjack_10: -8797944392057772178
+      blackjack_11: 7277723047230617545
+      blackjack_12: 3777532796368535257
+      blackjack_13: 9047993763792687779
+      blackjack_14: 6038203783775391198
+      blackjack_15: 6054390106630136941
+      blackjack_16: 3257580504426169857
+      blackjack_17: -7361261080658067932
+      blackjack_18: -5034629407928930786
+      blackjack_19: -6383839895120906333
+      blackjack_2: 5602467295481951106
+      blackjack_20: 5867101755881817795
+      blackjack_21: -2682716444146562893
+      blackjack_22: -8683585301552834055
+      blackjack_23: -2819266814739531517
+      blackjack_24: 3354746577029847489
+      blackjack_25: 4539954857461913467
+      blackjack_26: -5804189678007760435
+      blackjack_27: 7324749743494715546
+      blackjack_28: 8104862263122304409
+      blackjack_29: -1069578832501954124
+      blackjack_3: 3731435975037245232
+      blackjack_30: 7110609081987277965
+      blackjack_31: -8246333732912995341
+      blackjack_32: -6342598102353014782
+      blackjack_33: -4428098128703546966
+      blackjack_34: -7560655238454236649
+      blackjack_35: 5883986649282291479
+      blackjack_36: 1834025622243803465
+      blackjack_37: 5945116671221047477
+      blackjack_38: 8230513695856105618
+      blackjack_39: 7594259607108704051
+      blackjack_4: -1632921809474472740
+      blackjack_40: 511594781650977250
+      blackjack_41: -9179318581539187577
+      blackjack_42: 2646998058041069526
+      blackjack_43: 5174285842038363752
+      blackjack_44: 4080728314143525939
+      blackjack_45: 3989076233602534594
+      blackjack_46: -3406077734648603380
+      blackjack_47: 7702827247823003531
+      blackjack_48: -8579151360276117972
+      blackjack_49: -2632688697808028711
+      blackjack_5: -8035075656146188468
+      blackjack_50: 380620662340591077
+      blackjack_51: -8248382983277060791
+      blackjack_6: -3823702879447715079
+      blackjack_7: -5116190457816994767
+      blackjack_8: 8160430746844730666
+      blackjack_9: -6040793406807571796
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
