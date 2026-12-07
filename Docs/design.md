@@ -23,7 +23,7 @@ PharmacyGo! is a study game for OSU PHAR736 students, developed in Unity and hos
 ## Deployment
 - Game: Unity WebGL build uploaded to [Itch.io](https://abloomis.itch.io/pharmacy-go-v3) manually, public access.
 - Admin app: csv or xslx file uploaded manually.
-- Rollback: re-upload the previous build to Itch.
+- Rollback: previous builds in /Builds can be pushed to Itch if rollbacks are necessary.
 
 ## Open questions
 - Movement: change to tile-based, or keep free + diagonal movement?
@@ -34,4 +34,3 @@ PharmacyGo! is a study game for OSU PHAR736 students, developed in Unity and hos
 ## Deferred decisions
 - Character customization: best approach (palette swap, different sprites) and how choices are saved.
 - Backend: using GitHub tokens may be limiting if player volume or rate limits increase.
-- Custom Tilesets: current tilesets are all free + open-source assets.
