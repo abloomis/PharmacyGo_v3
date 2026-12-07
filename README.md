@@ -30,6 +30,7 @@ This repository contains Version 3 of the game, developed as a capstone project 
 
 ```
 Assets/
+├── Art/                    # Sprites, tilesets, gfx
 ├── Scenes/
 │   └── Main Levels/        # All playable scenes including Main Menu
 ├── Scripts/                # Game logic and UI controllers
