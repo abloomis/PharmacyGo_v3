@@ -79,6 +79,13 @@ public class BlackjackMinigame : MonoBehaviour
     public Button[] answerButtons;
     public Button[] choiceButtons;
 
+    public Sprite[] cardSprites;
+    public Sprite cardBackSprite;
+    public Transform playerHandArea;
+    public Transform dealerHandArea;
+    public Image cardImagePrefab;
+    public float handSpacing = 12f;
+
     public bool startOnPlay = false;
     public int testDifficulty = 0;
     public int testLevel = 0;
@@ -104,6 +111,13 @@ public class BlackjackMinigame : MonoBehaviour
 
     void Awake()
     {
+        if (cardSprites != null)
+        {
+            System.Array.Sort(cardSprites, (a, b) =>
+                int.Parse(a.name.Substring(a.name.LastIndexOf('_') + 1))
+                .CompareTo(int.Parse(b.name.Substring(b.name.LastIndexOf('_') + 1))));
+        }
+
         if (hitButton != null) hitButton.onClick.AddListener(Hit);
         if (standButton != null) standButton.onClick.AddListener(Stand);
         if (restartButton != null) restartButton.onClick.AddListener(RestartPlay);
@@ -311,7 +325,7 @@ public class BlackjackMinigame : MonoBehaviour
             choiceButtons[i].gameObject.SetActive(show);
             if (show)
             {
-                choiceButtons[i].GetComponentInChildren<TextMeshProUGUI>().text = offeredCards[i].ToString();
+                choiceButtons[i].image.sprite = GetCardSprite(offeredCards[i]);
             }
         }
     }
@@ -440,6 +454,38 @@ public class BlackjackMinigame : MonoBehaviour
         else
         {
             dealerHandText.text = "Dealer: " + HandToString(dealerHand) + " (" + HandValue(dealerHand) + ")";
+        }
+
+        DrawHand(playerHandArea, playerHand, false);
+        DrawHand(dealerHandArea, dealerHand, dealerHoleHidden);
+    }
+
+    private Sprite GetCardSprite(BlackjackCard card)
+    {
+        int[] suitToColumn = { 3, 0, 2, 1 };
+        return cardSprites[(card.rank - 1) * 4 + suitToColumn[card.suit]];
+    }
+
+    private void DrawHand(Transform area, List<BlackjackCard> hand, bool hideSecond)
+    {
+        if (area == null || cardImagePrefab == null) return;
+        foreach (Transform child in area) Destroy(child.gameObject);
+
+        HorizontalLayoutGroup layout = area.GetComponent<HorizontalLayoutGroup>();
+        if (layout != null && hand.Count > 1)
+        {
+            float cardWidth = cardImagePrefab.rectTransform.sizeDelta.x;
+            float areaWidth = ((RectTransform)area).rect.width;
+            float fit = (areaWidth - cardWidth * hand.Count) / (hand.Count - 1);
+            layout.spacing = Mathf.Min(handSpacing, fit);
+        }
+
+        for (int i = 0; i < hand.Count; i++)
+        {
+            Image img = Instantiate(cardImagePrefab, area);
+            bool hidden = hideSecond && i == 1;
+            img.sprite = hidden ? cardBackSprite : GetCardSprite(hand[i]);
+            img.color = (hidden && cardBackSprite == null) ? new Color(0.55f, 0.12f, 0.12f, 1f) : Color.white;
         }
     }
 
